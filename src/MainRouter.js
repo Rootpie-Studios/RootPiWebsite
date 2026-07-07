@@ -11,6 +11,7 @@ import StreaksPrivacyPolicyPage from "./Pages/StreaksPrivacyPolicyPage";
 import TimetrackerPrivacyPolicyPage from "./Pages/TimeTrackerPrivacyPolicyPage";
 import LekaosPrivacyPolicyPage from "./Pages/LekaosPrivacyPolicyPage";
 import BogeyBeastsPrivacyPolicyPage from "./Pages/BogeyBeastsPrivacyPolicyPage";
+import BautaFitPrivacyPolicyPage from "./Pages/BautaFitPrivacyPolicyPage";
 import SetupGuidePage from "./Pages/SetupGuidePage";
 
 function MainRouter(props) {
@@ -47,6 +48,11 @@ function MainRouter(props) {
           exact
           path="/bogeybeasts-privacy-policy"
           element={<BogeyBeastsPrivacyPolicyPage />}
+        />
+        <Route
+          exact
+          path="/bautafit-privacy-policy"
+          element={<BautaFitPrivacyPolicyPage />}
         />
         <Route exact path="*" element={<NotFoundPage />} />
       </Routes>
