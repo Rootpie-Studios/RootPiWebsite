@@ -12,6 +12,7 @@ import TimetrackerPrivacyPolicyPage from "./Pages/TimeTrackerPrivacyPolicyPage";
 import LekaosPrivacyPolicyPage from "./Pages/LekaosPrivacyPolicyPage";
 import BogeyBeastsPrivacyPolicyPage from "./Pages/BogeyBeastsPrivacyPolicyPage";
 import BautaFitPrivacyPolicyPage from "./Pages/BautaFitPrivacyPolicyPage";
+import EffortlessGolfPrivacyPolicyPage from "./Pages/EffortlessGolfPrivacyPolicyPage";
 import SetupGuidePage from "./Pages/SetupGuidePage";
 
 function MainRouter(props) {
@@ -53,6 +54,11 @@ function MainRouter(props) {
           exact
           path="/bautafit-privacy-policy"
           element={<BautaFitPrivacyPolicyPage />}
+        />
+        <Route
+          exact
+          path="/effortless-golf-privacy-policy"
+          element={<EffortlessGolfPrivacyPolicyPage />}
         />
         <Route exact path="*" element={<NotFoundPage />} />
       </Routes>
